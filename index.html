@@ -1,86 +1,9 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aragonda Deekshitha — Digital Marketing Portfolio</title>
-<style>
-@font-face{font-family:Display;src:url(assets/BebasNeue_400Regular.ttf);font-weight:400}
-@font-face{font-family:Script;src:url(assets/Caveat_400Regular.ttf);font-weight:400}
-@font-face{font-family:DM;src:url(assets/DMSans_400Regular.ttf);font-weight:400}
-@font-face{font-family:DM;src:url(assets/DMSans_700Bold.ttf);font-weight:700}
-
-*{box-sizing:border-box}body{margin:0;--wine:#590718;--pink:#ffdedf;color:var(--wine);font:17px/1.46 DM,Arial,sans-serif;background:#fffcf9}
-a{color:inherit;text-underline-offset:5px}a:hover{text-decoration:underline}nav,section,footer,header{padding:65px max(6vw, (100vw - 1140px)/2)}nav,.line,summary{display:flex;align-items:center;justify-content:space-between;gap:20px}
-nav,small,.line,summary em{font:bold 12px DM,Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase}nav{padding-top:26px;padding-bottom:26px}nav a,.line a{text-decoration:none}nav a:first-child{margin-right:auto;font-size:15px}
-h1,h2,h3,p{margin:0}h1,h2,h3,summary,.number{font:normal 84px/.94 Display,Impact,sans-serif;letter-spacing:-.025em}
-header{text-align:center;padding-top:35px;padding-bottom:28px}h1{font-size:min(13.9vw,180px);white-space:nowrap;letter-spacing:-.036em}
-.fan{position:relative;width:min(54vw,670px);aspect-ratio:2;margin:-1.4vw auto 0}
-.photo{background-image:url(assets/editorial.png);background-size:306% 204%;background-position:var(--x) var(--y);background-repeat:no-repeat;aspect-ratio:1}
-.a{--x:0%;--y:0%}.b{--x:50%;--y:0%}.c{--x:100%;--y:0%}.d{--x:0%;--y:100%}.e{--x:50%;--y:100%}.f{--x:100%;--y:100%}
-.fan div{position:absolute;width:42%;border:8px solid #fff;box-shadow:0 6px 18px #39030b30;top:9%;left:3%;transform:rotate(-13deg)}
-.fan .c{left:55%;transform:rotate(12deg)}.fan .e{left:29%;transform:rotate(-3deg);top:0}
-.sign{display:inline-block;position:relative;transform:rotate(-7deg);font:normal min(8vw,106px)/1 Script,cursive;letter-spacing:-.06em;margin:-4vw auto 30px;text-shadow:0 0 5px white;-webkit-text-stroke:6px #fffcf9;paint-order:stroke fill}
-.dark{background:var(--wine);color:#fffaf5}.split{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:8%}
-h2{font-size:min(8.5vw,110px)}p{margin-top:14px;max-width:55ch}.dark small{color:var(--pink)}.dots{font:38px/.8 Arial;letter-spacing:2px;margin-bottom:20px}
-.stats{background:#fffaf5;color:var(--wine);display:flex;justify-content:space-around;text-align:center;border-radius:18px;padding:20px 5px;margin-top:28px;font-size:14px}.number{font-size:44px;display:block}
-.split .photo{border-radius:18%;border:1px solid #ffffff80}
-.center{text-align:center}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 22px;margin:36px 0}
-.grid .photo{border-radius:26px;margin-bottom:18px;border:1px solid #58061845;transition:transform .3s}
-.grid a{display:block;text-decoration:none}.grid a:hover .photo{transform:translateY(-5px)}h3{font-size:clamp(30px,3vw,43px)}
-.grid p{font-size:16px;margin:7px 0;color:#432b30}.note{font-size:13px;opacity:.84}
-.row{border-top:1px solid #ffffff70;padding:18px 0}.row p{margin:5px 0}.row b{font-size:21px}.skills{margin-top:26px;line-height:1.8}
-details{border-top:1px solid #59071866}details:last-child{border-bottom:1px solid}summary{cursor:pointer;list-style:none;font-size:clamp(28px,4vw,58px);padding:25px 0}summary::-webkit-details-marker{display:none}summary:after{content:'+'}details[open] summary:after{content:'−'}summary em{margin-right:auto}
-#cases h2{margin-bottom:30px}.case{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding-bottom:36px}.box{padding:32px;background:#f3e0dd;border-radius:22px}.box p{margin:10px 0}blockquote{font:30px/1.22 Georgia,serif;margin:15px 0}
-.timeline{display:flex;gap:5px;margin:20px 0;flex-wrap:wrap}.timeline span{padding:10px;background:var(--wine);color:white;border-radius:6px;font-size:14px}
-footer .line{margin-top:45px}footer>a{display:inline-block;margin-top:24px;font-size:clamp(23px,4vw,50px)}footer h2{font-size:min(12vw,150px)}
-@media(max-width:800px){nav{font-size:10px;gap:14px}nav a:first-child{font-size:12px}.grid{grid-template-columns:1fr 1fr}.split,.case{grid-template-columns:1fr;gap:30px}.split .photo{max-width:420px;width:100%;justify-self:center}.fan{width:68vw}.sign{font-size:10vw}h2{font-size:13vw}section,footer{padding-block:42px}.line{font-size:10px}summary em{display:none}}
-@media(max-width:540px){body{font-size:16px}nav a:nth-child(4),nav a:nth-child(2){display:none}nav{gap:12px;padding-block:20px}nav a:first-child{width:80px}header{padding-top:32px}h1{white-space:normal;font-size:24vw;line-height:.82}.fan{margin-top:-2vw;width:82vw}.fan div{border-width:4px}.sign{font-size:13vw;margin-bottom:37px}.line{letter-spacing:.04em}.grid{gap:24px 12px}.grid p{font-size:14px}.grid h3{font-size:26px}.grid .photo{border-radius:17px;margin-bottom:12px}.box{padding:21px}.stats{font-size:12px}h2{font-size:16vw}.number{font-size:36px}summary{font-size:32px}.case{gap:20px}footer h2{font-size:17vw}}
-
-.hero{display:block;width:min(32vw,385px);margin:-3vw auto 0;position:relative;border-radius:0 0 48% 48%}
-.sign{display:block;width:fit-content;margin:-.47em auto .32em}
-.portrait{overflow:hidden;background:#edc9bc;border-radius:60px;aspect-ratio:1/1;position:relative}
-.portrait img{width:105%;position:absolute;left:0;top:-14%}
-#results{background:#f8eae5;text-align:center}
-#results p{margin:16px auto}
-.metrics{display:grid;grid-template-columns:repeat(3,1fr);margin:32px auto;max-width:960px}
-.metrics div+div{border-left:1px solid #ac8285}
-.metrics strong{display:block;font:normal clamp(44px,7vw,96px)/1 Display,sans-serif}
-.brands{display:flex;justify-content:center;gap:2vw;flex-wrap:wrap;font:bold clamp(18px,2vw,30px) DM,sans-serif}
-.brands span+span:before{content:'✦';margin-right:2vw;font-size:.65em}
-.links{margin-top:26px;display:flex;flex-wrap:wrap;gap:24px}
-@media(max-width:700px){.hero{width:57vw;margin-top:-5vw}.sign{font-size:14vw}.metrics{font-size:13px}.metrics div{padding:3px}.metrics strong{font-size:10vw}.brands{display:grid;grid-template-columns:1fr 1fr}.brands span+span:before{content:none}.portrait{max-width:400px;width:100%;justify-self:center}}
-</style></head><body>
-<nav id="top"><a href="#top">Aragonda Deekshitha</a><a href="#about">About</a><a href="#work">My work</a><a href="#experience">Experience</a><a href="#results">Results</a><a href="#contact">Contact</a></nav>
-<header><h1>Digital Marketing</h1><img class="hero" src="assets/Deekshitha-Hero.png" alt="Aragonda Deekshitha"><div class="sign">Deekshitha <span style="font-family:serif;font-size:.6em">♡</span></div>
-<div class="line"><span>Hyderabad, India</span><a href="#work">Explore my work ↓</a></div></header>
-<section class="dark split" id="about"><div><div class="dots">•••</div><h2>Who am I?</h2><p>I’m Deekshitha, a digital marketer and video creator based in Hyderabad. I work on both sides of an ad, from writing the first line to checking how many people started a conversation.</p><p>At Cre8vstudio, I set up Meta campaigns, review websites and plan social content. I also create videos in Telugu and English for audiences who switch between both languages, just like I do.</p>
-<div class="stats"><div><span class="number">6 mo</span>UGC creation</div><div><span class="number">2</span>Languages</div><div><span class="number">9/10</span>B.Com CGPA</div></div></div><div class="portrait"><img src="assets/Deekshitha-About.png" alt="Deekshitha smiling"></div></section>
-<section id="results"><small>Meta Ads · One month across four brands</small><h2>Campaign results</h2>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digital marketing | Aragonda Deekshitha</title><link rel="stylesheet" href="style.css"></head><body><nav id="top"><a href="index.html" aria-current="page">Aragonda Deekshitha</a><a href="performance.html">Performance marketing</a><a href="websites.html">Websites</a><a href="video.html">Video editing</a><a href="content.html">Content creation</a></nav><main><header><h1>Digital Marketing</h1><img class="hero" src="assets/Deekshitha-Hero.png" alt="Aragonda Deekshitha"><div class="sign">Deekshitha <span style="font-family:serif;font-size:.6em">♡</span></div>
+<div class="line"><span>Hyderabad, India</span><a href="performance.html">Explore Meta Ads →</a></div></header><section id="results"><small>Meta Ads · One month across four brands</small><h2>Campaign results</h2>
 <div class="metrics"><div><strong>≈₹4L</strong>Ad spend</div><div><strong>₹16L+</strong>Attributed revenue</div><div><strong>≈4×</strong>Return on ad spend</div></div>
 <div class="brands"><span>Skyhy</span><span>Super Club</span><span>Raccha</span><span>Jammin Junction</span></div>
 <p>I ran paid campaigns across all four brands, from writing ad copy and setting up campaigns to tracking enquiries and reviewing costs.</p>
 <p class="note">Combined estimates for one month. Return on ad spend is attributed revenue divided by ad spend.</p>
-<a href="#project0">See how I assessed enquiries ↓</a></section>
-<section id="work"><h2 class="center">My work includes</h2><div class="grid">
-<a href="#project0"><div class="photo a"></div><h3>Performance marketing ↗</h3><p>I set up Meta campaigns, build lead forms and track the cost of starting a conversation.</p></a>
-<a href="#project1"><div class="photo b"></div><h3>Video editing ↗</h3><p>I edit sports and event footage into short reels, choosing the opening shot, pacing and final cut.</p></a>
-<a href="#project2"><div class="photo c"></div><h3>UGC creation ↗</h3><p>I create product B-roll, reviews, try-on videos and bilingual demos for skincare and education brands.</p></a>
-<a href="#project3"><div class="photo d"></div><h3>Website audits ↗</h3><p>I review landing pages from the first headline through to the enquiry or product page.</p></a>
-<a href="#project4"><div class="photo e"></div><h3>Social media ↗</h3><p>I research competitors, plan content and shortlist creators for collaborations.</p></a>
-<a href="#project5"><div class="photo f"></div><h3>Ad copywriting ↗</h3><p>I write hooks, captions and calls to action for Instagram campaigns and event promotions.</p></a>
-
-</div><div class="note">These six cover images are AI illustrations. Explore my earlier portfolios for original work.</div>
-<div class="links"><a href="https://drive.google.com/file/d/186YuFS6xNzLwycCcetYt6BFnq5upE69Q/view">Content portfolio · PDF ↗</a><a href="https://drive.google.com/file/d/1QLE48OmuywFNFBOY1bDONYVtl5BIz-tT/view">UGC portfolio · PDF ↗</a></div></section>
-<section class="dark split" id="experience"><div><div class="dots">•••</div><h2>Experience<br>&amp; education</h2><p class="skills">Meta Ads Manager · Excel · Canva<br>CapCut · VN · Instagram Edits</p></div>
-<div><div class="row"><small>October 2026 – Present</small><p><b>Cre8vstudio</b><br>Performance marketing · Full-time</p></div><div class="row"><small>June – September 2026</small><p><b>Cre8vstudio</b><br>Performance marketing intern</p></div><div class="row"><small>2023 – 2026</small><p><b>B.Com in Marketing</b><br>Loyola Academy · Osmania University</p></div></div></section>
-<section id="cases"><h2>Case studies</h2>
-<details id="project0" open><summary><em>01 / Meta Ads</em>What does an enquiry cost?</summary><div class="case"><div><small>Performance marketing</small><p>For a local entertainment campaign, I tracked how many people started a conversation and what each one cost. One day brought 13 conversations at ₹76 each. Another brought seven at ₹66.93 each.</p></div><div class="box"><small>Comparing two days</small><p>The lower-cost day brought six fewer conversations. Before shifting spend, I’d check how many enquiries from each day turned into bookings.</p><p class="note">These are daily snapshots. Booking data wasn’t included.</p></div></div></details>
-<details id="project1" ><summary><em>02 / Football reel</em>Show the win first</summary><div class="case"><div><small>Video editing</small><p>I had warm-up footage from one day and a win from another. I opened with the yellow team celebrating, then cut back to the drills. That let the rest of the reel show what went into the win.</p></div><div class="box"><small>Edit sequence</small><div class="timeline"><span>Victory</span><span>Warm-up</span><span>Game</span><span>Goals</span><span>Victory</span></div><p>Returning to the celebration gives the opening shot a different meaning the second time around.</p></div></div></details>
-<details id="project2" ><summary><em>03 / EdTech UGC</em>A question parents know</summary><div class="case"><div><small>UGC creation</small><p>For Professor Curious, I created videos about a voice tutor. My starting point was a familiar scene at home, a child stuck on a homework question while a parent is busy.</p></div><div class="box"><small>Sample opening · Telugu + English</small><blockquote>“Amma, ee sum ela cheyali?”</blockquote><p>“Mee pillalu homework chestunnappudu ila aduguthara? Let me show you how they can ask a voice tutor.”</p></div></div></details>
-<details id="project3" ><summary><em>04 / Websites</em>Following the ad click</summary><div class="case"><div><small>Website audits</small><p>I’ve reviewed fashion and skincare websites. The first thing I look for is whether someone arriving from an ad can immediately find what caught their attention.</p></div><div class="box"><small>Example recommendation · Fashion</small><p>If the ad features one handbag, send the shopper to that bag’s page. Put the price, available colours and delivery estimate near the purchase button.</p></div></div></details>
-<details id="project4" ><summary><em>05 / Creator outreach</em>Finding local expertise</summary><div class="case"><div><small>Social media</small><p>For a Hyderabad skincare brief, I researched dermatologist creators on Instagram and LinkedIn. The brief called for ten nano and ten micro creators.</p></div><div class="box"><small>Shortlisting process</small><p>I checked location, specialty and audience size. I kept contact requests separate from confirmed interest so the team could see who still needed a follow-up.</p></div></div></details>
-<details id="project5" ><summary><em>06 / Event promotion</em>Give people a reason to message</summary><div class="case"><div><small>Ad copywriting</small><p>For live events, I use the opening line to help people picture the evening. I follow it with a simple way to check availability.</p></div><div class="box"><small>Sample Instagram ad</small><blockquote>“Your group chat finally has a plan.”</blockquote><p>Live music, a table for your friends and a whole set to sing along to. DM us for timings and reservations.</p></div></div></details>
-
-</section><footer id="contact" class="dark"><small>Contact · Hyderabad, India</small><h2>Let’s work together</h2><p>Send me your brief by email or Instagram. Tell me what you’re promoting, who you want to reach and when you want to launch.</p><div class="links"><a href="mailto:itsdeekshithaa@gmail.com">itsdeekshithaa@gmail.com</a></div><a href="https://www.instagram.com/its.deekshithaa/">@its.deekshithaa ↗</a><div class="line"><a href="https://github.com/deekshitha25git">GitHub ↗</a><a href="#top">Back to top ↑</a></div></footer>
-<script>
-function reveal(){const section=document.getElementById(location.hash.slice(1));if(section && section.tagName==='DETAILS'){section.open=true;section.scrollIntoView()}}
-window.addEventListener('hashchange',reveal);document.querySelectorAll('.grid a').forEach(a=>a.onclick=()=>document.getElementById(a.hash.slice(1)).open=true);reveal()
-</script></body></html>
+<a class="go" href="performance.html">Read the campaign case study →</a></section><section class="dark split" id="about"><div><div class="dots">•••</div><h2>Who am I?</h2><p>I’m Deekshitha, a performance marketer based in Hyderabad. I run Meta Ads for hospitality and entertainment brands. I write the first line of the ad, set up the campaign and track what each enquiry costs.</p><p>At Cre8vstudio, I set up Meta campaigns, review websites and plan social content. I also create videos in Telugu and English for audiences who switch between both languages, just like I do.</p>
+<div class="stats"><div><span class="number">6 mo</span>UGC creation</div><div><span class="number">2</span>Languages</div><div><span class="number">9/10</span>B.Com CGPA</div></div></div><div class="portrait"><img src="assets/Deekshitha-About.png" alt="Deekshitha smiling"></div></section><section class="split" id="experience"><div><div class="dots">•••</div><h2>Experience<br>&amp; education</h2><p class="skills">Meta Ads Manager · Excel · Canva<br>CapCut · VN · Instagram Edits</p></div>
+<div><div class="row"><small style="color:inherit">October 2026 – Present</small><p><b>Cre8vstudio</b><br>Performance marketing · Full-time</p></div><div class="row"><small style="color:inherit">June – September 2026</small><p><b>Cre8vstudio</b><br>Performance marketing intern</p></div><div class="row"><small style="color:inherit">2023 – 2026</small><p><b>B.Com in Marketing</b><br>Loyola Academy · Osmania University</p></div></div></section></main><section class="next"><small>01 / 05</small><a href="performance.html">Performance marketing →</a></section><footer id="contact" class="dark"><small>Contact · Hyderabad, India</small><h2>Let’s work together</h2><p>Send me your brief by email or Instagram. Tell me what you’re promoting, who you want to reach and when you want to launch.</p><div class="links"><a href="mailto:itsdeekshithaa@gmail.com">itsdeekshithaa@gmail.com</a></div><a href="https://www.instagram.com/its.deekshithaa/">@its.deekshithaa ↗</a><div class="line"><a href="https://github.com/deekshitha25git">GitHub ↗</a><a href="#top">Back to top ↑</a></div></footer></body></html>

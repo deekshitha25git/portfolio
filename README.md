@@ -1,11 +1,5 @@
-# Aragonda Deekshitha | Digital marketing portfolio
+# Aragonda Deekshitha | Performance marketing portfolio
 
-Performance marketing, UGC, video editing, website audits, social media and ad copywriting.
+Open index.html with the other pages, style.css and assets in the same directory. No build step is needed.
 
-## Preview
-
-Open `index.html` in a browser with the `assets` folder alongside it. No build step is required. The two earlier PDF portfolios open in Google Drive.
-
-## Updating the portfolio
-
-Edit `index.html` to update the campaign figures, case studies and contact links. Keep the portrait PNGs, editorial illustration, fonts and font licenses together in `assets`.
+The site leads with Meta Ads campaign results, followed by website audits, video editing and content creation. The final page links to the content portfolio on Google Drive.
